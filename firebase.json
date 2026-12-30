@@ -1,0 +1,4 @@
+{
+  "storage": { "rules": "firebase-rules/storage.rules" },
+  "database": { "rules": "firebase-rules/database.rules.json" }
+}
